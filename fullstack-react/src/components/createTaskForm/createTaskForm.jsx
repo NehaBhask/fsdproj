@@ -195,7 +195,7 @@ export function CreateTaskForm() {
                         selected={field.value}
                         onSelect={field.onChange}
                         disabled={(date) =>
-                          date > new Date() || date < new Date("2024-01-01")
+                          date < new Date("2026-03-23")
                         }
                         initialFocus
                       />
